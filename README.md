@@ -2,7 +2,7 @@
 
 A polished, Linear-style task board built with React + TypeScript to demonstrate product-engineering craft: layout fidelity, real state behaviour, keyboard workflows and responsive design.
 
-**Live demo:** _add your deployed URL here_
+**Live demo:** https://flowboard-demo-delta.vercel.app
 
 ## Features
 
